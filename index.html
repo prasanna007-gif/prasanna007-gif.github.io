@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scanlines"></div>
+    <div class="noise"></div>
+
+    <nav class="navbar">
+        <div class="logo">PORTFOLIO <span class="blink">_</span></div>
+        <ul class="nav-links">
+            <li class="active" data-slide="0">HOME</li>
+            <li data-slide="1">PROJECTS</li>
+            <li data-slide="2">CONTACT</li>
+        </ul>
+    </nav>
+
+    <div class="slider-container">
+        <div class="slide" id="slide-home">
+            <div class="content">
+                <div class="hero-visual">
+                    <img src="WhatsApp Image 2026-02-09 at 2.07.28 AM.jpeg" alt="Futuristic Orb" class="floating-orb">
+                </div>
+                <h1 class="glitch">MUTHU PRASANNA</h1>
+                <p class="subtitle">DEPARTMENT OF TEXTILE TECHNOLOGY</p>
+                <div class="cta-container">
+                    <button class="cyber-btn" onclick="goToSlide(1)">VIEW WORK</button>
+                </div>
+            </div>
+            <div class="background-animation"></div>
+        </div>
+
+        <div class="slide" id="slide-projects">
+            <div class="content">
+                <br>
+                <h2>SELECTED WORKS</h2>
+                <div class="projects-grid">
+                    <div class="project-card" onclick="window.open('fusiond.pdf', '_blank')">
+                        <div class="card-overlay"></div>
+                        <h3>FUSION 360</h3>
+                        <p>View Certificate</p>
+                    </div>
+                    <div class="project-card" onclick="window.open('tinkercaddd.pdf', '_blank')">
+                        <div class="card-overlay"></div>
+                        <h3>TINKER CAD</h3>
+                        <p>View Certificate</p>
+                    </div>
+                    <div class="project-card" onclick="window.open('mitd.pdf', '_blank')">
+                        <div class="card-overlay"></div>
+                        <h3>MIT</h3>
+                        <p>View Certificate</p>
+                    </div>
+                    <div class="project-card" onclick="window.open('scratchd.pdf', '_blank')">
+                        <div class="card-overlay"></div>
+                        <h3>SCRATCH</h3>
+                        <p>View Certificate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="slide" id="slide-contact">
+            <div class="content">
+                <h2>INITIATE CONTACT</h2>
+                <form class="contact-form">
+                    <div class="input-group">
+                        <input type="text" placeholder="ACCESS ID (NAME)" required>
+                        <span class="bar"></span>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="COMM LINK (EMAIL)" required>
+                        <span class="bar"></span>
+                    </div>
+                    <div class="input-group">
+                        <textarea placeholder="TRANSMISSION (MESSAGE)" required></textarea>
+                        <span class="bar"></span>
+                    </div>
+                    <button type="submit" class="cyber-btn">SEND TRANSMISSION</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="navigation-controls">
+        <button class="nav-arrow prev" onclick="moveSlide(-1)">&#10094;</button>
+        <div class="indicators">
+            <span class="dot active" onclick="goToSlide(0)"></span>
+            <span class="dot" onclick="goToSlide(1)"></span>
+            <span class="dot" onclick="goToSlide(2)"></span>
+        </div>
+        <button class="nav-arrow next" onclick="moveSlide(1)">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
